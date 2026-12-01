@@ -187,13 +187,13 @@ The following screenshots demonstrate the available implementation and applicati
 
 The Audit Readiness Simulator provides controls for exploring inspection pass marks, violations, fines, and remediation days. Simulations run on a copy of the data.
 
-![Audit Readiness Simulator](05_Audit_Readiness_Simulator.webp.webp)
+![Audit Readiness Simulator](05_Audit_Readiness_Simulator.webp.jpeg)
 
 ### 7.6 Sentiment Reviews & Rating Simulator
 
 The Sentiment Simulator allows users to explore how negative reviews may affect outlet ratings and revenue at risk, and how many positive reviews may be needed for recovery.
 
-![Sentiment Reviews and Rating Simulator](06_Sentiment_Reviews_Rating_Simulator.webp.webp)
+![Sentiment Reviews and Rating Simulator](06_Sentiment_Reviews_Rating_Simulator.webp.jpeg)
 
 ## 8. Project Structure
 
