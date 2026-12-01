@@ -174,15 +174,15 @@ The following screenshots demonstrate the implemented modules.
 
 ### 5.2 RAG Document Ingestion
 
-![RAG Document Ingestion](Screenshots/02_RAG_Document_Ingestion.webp)
+![RAG Document Ingestion](Screenshots/02_RAG_Document_Ingestion.webp.jpeg)
 
 ### 5.3 Admin – Teach Copilot
 
-![Admin Teach Copilot Questions](Screenshots/03_Admin_Teach_Copilot_Questions.webp)
+![Admin Teach Copilot Questions](Screenshots/03_Admin_Teach_Copilot_Questions.webp.jpeg)
 
 ### 5.4 AI Copilot – Taught Answer
 
-![AI Copilot Taught Answer](Screenshots/04_AI_Copilot_Taught_Answer.webp)
+![AI Copilot Taught Answer](Screenshots/04_AI_Copilot_Taught_Answer.webp.jpeg)
 
 ### 5.5 Audit Readiness Simulator
 
