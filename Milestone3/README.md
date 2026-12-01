@@ -170,7 +170,7 @@ The following screenshots demonstrate the implemented modules.
 
 ### 5.1 RAG Knowledge Base Results
 
-![RAG Knowledge Base Results](Screenshots/01_RAG_Knowledge_Base_Results.webp)
+![RAG Knowledge Base Results](Screenshots/01_RAG_Knowledge_Base_Results.webp.jpeg)
 
 ### 5.2 RAG Document Ingestion
 
