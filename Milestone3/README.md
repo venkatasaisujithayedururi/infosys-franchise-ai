@@ -1,256 +1,324 @@
 # FranchiseOps AI – Milestone 3
 
-**Infosys Springboard Internship 7.0 | Batch 4 | Team 03**
+### Agentic AI for Franchise Management System with Performance Monitoring Assistance
 
-**Project Title:** Agentic AI for Franchise Management System with Performance Monitoring Assistance
+**Internship:** Infosys Springboard Internship 7.0 – Batch 4  
+**Domain:** Artificial Intelligence  
+**Team:** Team 03  
+**Project:** FranchiseOps AI – Agentic Franchise Operations Intelligence Platform
 
-**Project Name:** FranchiseOps AI – Agentic Franchise Operations Intelligence Platform
-
-**Domain:** Artificial Intelligence
-
-**Tagline:** Transforming Franchise Operations into Intelligent, Data-Driven Decisions.
+**Tagline:** Transforming franchise operations into intelligent, data-driven decisions.
 
 ---
 
 ## 1. Project Overview
 
-FranchiseOps AI is an Agentic AI-powered platform developed to improve franchise management and operational performance monitoring.
+FranchiseOps AI is an AI-powered franchise operations intelligence platform designed to help franchise owners, store managers, and administrators monitor business performance and make informed decisions.
 
-The system integrates intelligent agents, a hybrid Retrieval-Augmented Generation (RAG) system, an AI Copilot, operational simulators and administrative controls.
+The platform brings together franchise management, performance monitoring, Retrieval-Augmented Generation (RAG), an AI Copilot, and simulation-based analysis.
 
-It helps franchise owners and administrators monitor operations, identify potential problems, retrieve information from franchise-related documents and make informed business decisions.
+It aims to simplify operational decision-making by providing access to franchise-related knowledge, answering business questions, and supporting scenario-based performance analysis.
 
-## 2. Objectives
+## 2. Problem Statement
 
-- Automate franchise operational monitoring using AI agents.
-- Provide intelligent answers through the AI Copilot.
-- Implement hybrid document retrieval using FAISS and BM25.
-- Build a knowledge base containing franchise-related information.
-- Support unanswered-question teaching through Teach Copilot.
-- Simulate operational scenarios without modifying live data.
-- Implement authentication and role-based access control.
-- Maintain audit logs and system health monitoring.
+Franchise businesses manage several operational activities, including inventory, workforce, financial performance, marketing, customer feedback, and audit readiness.
 
-## 3. Technology Stack
+Managing these activities manually can create challenges such as:
+
+- Difficulty accessing relevant franchise information.
+- Time-consuming searches through documents and knowledge resources.
+- Delays in identifying operational problems.
+- Difficulty understanding business performance.
+- Limited support for scenario-based decision-making.
+- Challenges in maintaining consistent operational standards.
+
+FranchiseOps AI addresses these challenges through an integrated AI-powered platform.
+
+## 3. Project Objectives
+
+The main objectives are:
+
+1. Develop a centralized platform for franchise operations.
+2. Provide role-based access for different users.
+3. Build a document-based RAG knowledge system.
+4. Develop an AI Copilot to answer franchise-related questions.
+5. Support administrators in teaching and managing questions.
+6. Provide simulation-based analysis for important business areas.
+7. Help users understand operational performance and make better decisions.
+
+## 4. Key Features and Modules
+
+### 4.1 User Authentication and Role-Based Access Control
+
+The platform provides a login system with role-based access control.
+
+The application supports different user roles:
+
+- **Admin:** Manages users, knowledge resources, and administrative functions.
+- **Franchise Owner:** Monitors franchise performance and business information.
+- **Store Manager:** Handles store-level operational activities.
+- **Staff:** Accesses permitted operational information.
+- **Auditor:** Reviews audit-related information and readiness.
+
+Access to protected resources is controlled based on user permissions.
+
+### 4.2 RAG-Based Knowledge Management
+
+The platform uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from franchise-related knowledge documents.
+
+The knowledge management workflow includes:
+
+1. Collecting franchise-related documents.
+2. Extracting readable text from documents.
+3. Splitting the text into smaller chunks.
+4. Preparing the chunks for retrieval.
+5. Searching for relevant information when a question is asked.
+6. Providing retrieved context to the AI system for answering.
+
+The retrieval system uses:
+
+- FAISS for vector-based similarity search.
+- BM25 for keyword-based retrieval.
+- RAG to support context-aware answers.
+
+### 4.3 AI Copilot
+
+The AI Copilot helps users ask questions related to franchise operations.
+
+It supports knowledge-based question answering using the available franchise documents and taught questions.
+
+Main capabilities:
+
+- Answers franchise-related questions.
+- Retrieves relevant information from the knowledge base.
+- Supports taught questions.
+- Helps users access operational information.
+- Provides responses based on available knowledge resources.
+
+### 4.4 Admin – Teach Copilot
+
+The Teach Copilot feature allows administrators to manage and teach questions and answers to improve the system's responses.
+
+Key functions:
+
+- Add franchise-related questions.
+- Maintain taught questions and answers.
+- Improve question matching through synonyms.
+- Support consistent responses to frequently asked questions.
+
+### 4.5 Franchise Performance Simulators
+
+The platform includes simulation modules for different areas of franchise operations.
+
+**Inventory Simulator**
+
+Supports inventory-related scenario analysis and helps understand possible stock-level changes.
+
+**Workforce Simulator**
+
+Supports workforce-related scenario analysis, including staffing and operational requirements.
+
+**P&L Simulator**
+
+Supports financial scenario analysis to understand possible changes in revenue, expenses, and profitability.
+
+**Marketing Simulator**
+
+Supports marketing-related scenario analysis to understand possible campaign and performance outcomes.
+
+**Sentiment Simulator**
+
+Supports analysis of customer feedback and review-related scenarios.
+
+**Audit Readiness Simulator**
+
+Supports audit-readiness analysis by helping users understand potential compliance and operational gaps.
+
+The simulators are intended for scenario-based analysis. They use assumptions and controlled simulation inputs rather than directly changing live business records.
+
+## 5. Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core development |
-| FastAPI | Backend API |
+| Python | Core programming language |
+| FastAPI | Backend API development |
 | Streamlit | Application interface |
-| SQLite | Database |
-| FAISS | Vector-based retrieval |
+| SQLite | Database management |
+| FAISS | Vector similarity search |
 | BM25 | Keyword-based retrieval |
-| RAG | Knowledge-based question answering |
-| Google Colab | Model processing and notebook execution |
+| RAG | Context-aware question answering |
+| Google Colab | Development and execution environment |
 | PowerPoint | Project presentation |
 
-## 4. Major Features and Implementation
+## 6. System Workflow
 
-### 4.1 AI Copilot
+The overall workflow of the platform is:
 
-- Answers franchise-related questions.
-- Uses SQL-based answers for supported structured queries.
-- Uses operational agents, knowledge retrieval and GPU-based language models for open questions.
-- Supports follow-up questions and multilingual interaction.
-- Provides source information for knowledge-based answers.
+1. The user logs into the application.
+2. The system verifies authentication and user permissions.
+3. The user accesses the available modules based on their role.
+4. The RAG system retrieves relevant information from the knowledge base.
+5. The AI Copilot uses the retrieved context to answer questions.
+6. Administrators can manage taught questions and knowledge resources.
+7. Users can access the available performance simulators.
+8. Simulation results support operational understanding and decision-making.
 
-### 4.2 Hybrid RAG Knowledge Base
+## 7. Screenshots and Implementation Evidence
 
-The RAG system combines FAISS vector retrieval and BM25 keyword retrieval.
+The following screenshots demonstrate the available implementation and application workflow.
 
-Implementation includes:
-- Collection of websites and PDF documents.
-- Document text extraction and processing.
-- Text chunking.
-- Vector index creation.
-- BM25 index creation.
-- Retrieval of relevant information for answering questions.
+### 7.1 RAG Knowledge Base Results
 
-**Knowledge Base Results:**
+![RAG Knowledge Base Results](01_RAG_Knowledge_Base_Results.webp.jpeg)
 
-| Metric | Achieved Result |
-|---|---:|
-| PDFs saved in Google Drive | 855 |
-| PDFs with extractable text | 786 |
-| Synthetic documents | 20 |
-| Total chunks generated | 35,720 |
-| Average chunk size | 251 words |
-| Knowledge sources target | 150+ |
-| Knowledge sources target status | Reached |
+### 7.2 RAG Document Ingestion
 
-### 4.3 Teach Copilot
+![RAG Document Ingestion](02_RAG_Document_Ingestion.webp.jpeg)
 
-Teach Copilot improves the AI Copilot by allowing administrators to add unanswered questions and their correct answers.
+### 7.3 Admin – Teach Copilot Questions
 
-Features:
-- Find unanswered questions.
-- Add correct answers.
-- Add keywords and alternative question patterns.
-- Test questions again after teaching.
+![Admin Teach Copilot Questions](03_Admin_Teach_Copilot_Questions.webp.jpeg)
 
-**Teaching Results:**
+### 7.4 AI Copilot – Taught Answer
 
-| Metric | Result |
-|---|---:|
-| Target questions | 50 |
-| Questions taught | 67 |
-| Target status | Achieved |
-| Unanswered questions found | 0 |
-| Still open | 0 |
+![AI Copilot Taught Answer](04_AI_Copilot_Taught_Answer.webp.jpeg)
 
-### 4.4 Operational AI Agents
+### 7.5 Audit Readiness Simulator
 
-The platform includes six operational agents:
+The Audit Readiness Simulator provides controls for exploring inspection pass marks, violations, fines, and remediation days. Simulations run on a copy of the data.
 
-| Agent | Responsibility |
-|---|---|
-| Workforce Agent | Employee and staffing monitoring |
-| Outlet Agent | Outlet performance monitoring |
-| Inventory Agent | Stock and inventory monitoring |
-| Marketing Agent | Marketing performance analysis |
-| Sentiment Agent | Customer feedback and review analysis |
-| Audit Agent | Audit readiness and compliance monitoring |
+![Audit Readiness Simulator](05_Audit_Readiness_Simulator.webp.webp)
 
-### 4.5 Agent Simulators
+### 7.6 Sentiment Reviews & Rating Simulator
 
-The simulators support what-if analysis using private copies of operational data.
+The Sentiment Simulator allows users to explore how negative reviews may affect outlet ratings and revenue at risk, and how many positive reviews may be needed for recovery.
 
-| Simulator | Purpose |
-|---|---|
-| Inventory Simulator | Stock and inventory scenarios |
-| Workforce Simulator | Staffing scenarios |
-| P&L Simulator | Financial performance scenarios |
-| Marketing Simulator | Marketing impact scenarios |
-| Sentiment Simulator | Customer rating and review scenarios |
-| Audit Simulator | Audit readiness and compliance scenarios |
+![Sentiment Reviews and Rating Simulator](06_Sentiment_Reviews_Rating_Simulator.webp.webp)
 
-Simulation requirements include:
-- Configurable assumptions.
-- Random seed support.
-- 10th–90th percentile analysis.
-- Results based on copied data.
-- No modification of live operational records.
+## 8. Project Structure
 
-### 4.6 Authentication and Access Control
+The Milestone 3 folder contains the following main project files:
 
-The platform supports:
-- Login and registration.
-- JWT-based authentication.
-- User profile management.
-- Role-Based Access Control (RBAC).
-- Permission validation.
-- HTTP 403 responses for unauthorized access.
-- Admin access management.
-- IST timestamps.
+```text
+Milestone3/
+│
+├── FranchiseOpsAI_RAG_Builder_Milestone3.ipynb
+├── FranchiseOps_AI_Milestone3__Final.ipynb
+├── Milestone2_FranchiseOps_Task3.ipynb
+│
+├── Presentation.pdf
+├── Presentation.pptx
+├── README.md
+├── taught_questions.csv
+│
+├── 01_RAG_Knowledge_Base_Results.webp.jpeg
+├── 02_RAG_Document_Ingestion.webp.jpeg
+├── 03_Admin_Teach_Copilot_Questions.webp.jpeg
+├── 04_AI_Copilot_Taught_Answer.webp.jpeg
+├── 05_Audit_Readiness_Simulator.webp.webp
+└── 06_Sentiment_Reviews_Rating_Simulator.webp.webp
+```
 
-Supported roles:
-- Admin
-- Franchise Owner
-- Store Manager
-- Staff
-- Customer
+## 9. Installation and Execution
 
-### 4.7 Admin Dashboard
+### Prerequisites
 
-The Admin module provides:
-- Runtime monitoring.
-- GPU and model status.
-- Decisions and approvals.
-- User and access management.
-- Audit logs.
-- Copilot insights.
-- Teach Copilot.
-- System health checks.
-- Data governance.
+- Python 3.x
+- Google account
+- Google Colab
+- Required Python libraries
+- Access to the project files and knowledge resources
 
-## 5. Screenshots and Implementation Evidence
+### Execution Steps
 
-The following screenshots demonstrate the implemented modules.
+1. Open the RAG Builder notebook in Google Colab.
+2. Connect Google Drive.
+3. Configure the required knowledge-base resources.
+4. Run the notebook cells to prepare the RAG knowledge base.
+5. Open the final FranchiseOps AI application notebook.
+6. Configure the required environment variables and Colab Secrets.
+7. Enable access to the required secrets.
+8. Run the application setup and backend cells.
+9. Start the application and verify its health endpoint.
+10. Open the application interface and log in using the configured credentials.
 
-### 5.1 RAG Knowledge Base Results
+**Important:** Required credentials, API keys, JWT secrets, and other sensitive configuration values must be stored securely. Do not upload passwords, tokens, or private database files to GitHub.
 
-![RAG Knowledge Base Results](Screenshots/01_RAG_Knowledge_Base_Results.webp.jpeg)
+## 10. Security and Data Management
 
-### 5.2 RAG Document Ingestion
+The platform incorporates security and data-management considerations, including:
 
-![RAG Document Ingestion](Screenshots/02_RAG_Document_Ingestion.webp.jpeg)
+- Authentication for application access.
+- Role-based authorization.
+- Protected administrative operations.
+- Secure handling of application secrets.
+- Separation of simulation scenarios from live business data.
+- Controlled access to operational information.
 
-### 5.3 Admin – Teach Copilot
+## 11. Challenges Faced
 
-![Admin Teach Copilot Questions](Screenshots/03_Admin_Teach_Copilot_Questions.webp.jpeg)
+During the development of the project, the team encountered challenges such as:
 
-### 5.4 AI Copilot – Taught Answer
+- Collecting and preparing franchise-related knowledge documents.
+- Extracting useful text from different document formats.
+- Organizing documents into suitable chunks for retrieval.
+- Improving the relevance of RAG-based responses.
+- Integrating vector search and keyword-based retrieval.
+- Managing authentication and role-based permissions.
+- Designing useful simulation workflows.
+- Testing different application modules and resolving integration issues.
 
-![AI Copilot Taught Answer](Screenshots/04_AI_Copilot_Taught_Answer.webp.jpeg)
+These challenges helped the team understand practical aspects of AI application development, knowledge retrieval, backend integration, and system testing.
 
-### 5.5 Audit Readiness Simulator
+## 12. Future Enhancements
 
-![Audit Readiness Simulator](Screenshots/07_Audit_Readiness_Simulator.webp)
+Possible future improvements include:
 
-### 5.6 Sentiment Reviews and Rating Simulator
+- Integration with real-time franchise business data.
+- Advanced business performance dashboards.
+- Improved AI-based recommendations.
+- More detailed predictive analytics.
+- Additional franchise performance indicators.
+- Enhanced reporting and visualization.
+- Improved knowledge-base updating and management.
 
-![Sentiment Reviews and Rating Simulator](Screenshots/08_Sentiment_Reviews_Rating_Simulator.webp)
+## 13. Conclusion
 
-## 6. Project Files
+FranchiseOps AI demonstrates how Artificial Intelligence can support franchise management and operational decision-making.
 
-The Milestone 3 folder contains the following submitted deliverables:
+By combining RAG-based knowledge retrieval, an AI Copilot, role-based access control, and performance simulators, the platform provides an integrated approach to franchise operations intelligence.
 
-- `Milestone2_FranchiseOps_Task3.ipynb` – Project notebook.
-- `Presentation.pptx` – Project presentation.
-- `Presentation.pdf` – PDF version of the presentation.
-- `taught_questions.csv` – Taught questions dataset.
-- `README.md` – Project documentation.
-- `Screenshots/` – Implementation screenshots.
+The project helped the team gain practical exposure to AI technologies, document processing, information retrieval, backend development, application integration, and collaborative project development.
 
-## 7. Execution Environment
-
-The project uses Google Colab for notebook execution and Google Drive for storing knowledge-base documents and generated indexes.
-
-General execution workflow:
-
-1. Open the project notebook in Google Colab.
-2. Connect the required Google Drive storage.
-3. Configure the execution environment and dependencies.
-4. Execute the document ingestion and RAG-building process.
-5. Generate and load the FAISS and BM25 indexes.
-6. Initialize the application and required AI agents.
-7. Access the application and test the available modules.
-
-Refer to the project notebook for the actual configuration and execution instructions.
-
-## 8. Security and Data Management
-
-- Sensitive credentials and API keys must not be committed to GitHub.
-- Database files containing private data must not be uploaded.
-- Authentication is managed using JWT.
-- User permissions are validated through RBAC.
-- Administrative activities are recorded through audit logs.
-- Simulations use copied data rather than modifying live records.
-
-## 9. Team Information
-
-**Internship:** Infosys Springboard Internship 7.0
-
-**Batch:** 4
-
-**Team Number:** 03
-
-**Domain:** Artificial Intelligence
-
-**Project:** FranchiseOps AI
-
-## 10. Conclusion
-
-FranchiseOps AI demonstrates the application of Agentic AI, Retrieval-Augmented Generation and operational simulations in franchise management.
-
-The platform integrates intelligent agents, knowledge-based question answering, administrative monitoring, user access control and what-if analysis.
-
-The implementation aims to support better operational visibility, improve decision-making and provide an intelligent approach to franchise performance management.
+**FranchiseOps AI – Transforming Franchise Operations into Intelligent, Data-Driven Decisions.**
 
 ---
+
+## 14. Team Details
+
+**Internship:** Infosys Springboard Internship 7.0 – Batch 4  
+**Domain:** Artificial Intelligence  
+**Team:** Team 03
+
+**Project Mentor:** Mohamedsipli M.
+
+**Team Members:**
+- Moghitha
+- Kaushik
+- Aditya Kumar
+- Mrunali Karmore
+- Sujitha
+
+---
+
+## 15. Repository
 
 **GitHub Repository:**  
 https://github.com/venkatasaisujithayedururi/infosys-franchise-ai
 
-**Developed as part of Infosys Springboard Internship 7.0 – Batch 4, Team 03.**
+**Milestone 3 Folder:**  
+https://github.com/venkatasaisujithayedururi/infosys-franchise-ai/tree/main/Milestone3
+
+---
+
+**Developed as part of Infosys Springboard Internship 7.0 – Batch 4.**
