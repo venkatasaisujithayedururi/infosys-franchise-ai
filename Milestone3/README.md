@@ -166,34 +166,31 @@ The Admin module provides:
 
 ## 5. Screenshots and Implementation Evidence
 
-Screenshots demonstrating the implemented modules are provided below.
+The following screenshots demonstrate the implemented modules.
 
-### 5.1 Admin System Check
-![Admin System Check](Screenshots/01_Admin_System_Check.png)
+### 5.1 RAG Knowledge Base Results
 
-### 5.2 AI Copilot
-![AI Copilot](Screenshots/02_AI_Copilot.png)
+![RAG Knowledge Base Results](Screenshots/01_RAG_Knowledge_Base_Results.webp)
 
-### 5.3 Audit Simulator
-![Audit Simulator](Screenshots/03_Audit_Simulator.png)
+### 5.2 RAG Document Ingestion
 
-### 5.4 Sentiment Simulator
-![Sentiment Simulator](Screenshots/04_Sentiment_Simulator.png)
+![RAG Document Ingestion](Screenshots/02_RAG_Document_Ingestion.webp)
 
-### 5.5 Google Drive Knowledge Base
-![Google Drive Knowledge Base](Screenshots/05_Google_Drive_Knowledge_Base.png)
+### 5.3 Admin – Teach Copilot
 
-### 5.6 Application Login
-![Application Login](Screenshots/06_FranchiseOpsAI_Login.png)
+![Admin Teach Copilot Questions](Screenshots/03_Admin_Teach_Copilot_Questions.webp)
 
-### 5.7 RAG Knowledge Base Results
-![RAG Knowledge Base Results](Screenshots/07_RAG_Knowledge_Base_Results.png)
+### 5.4 AI Copilot – Taught Answer
 
-### 5.8 Document Ingestion
-![Document Ingestion](Screenshots/08_Document_Ingestion.png)
+![AI Copilot Taught Answer](Screenshots/04_AI_Copilot_Taught_Answer.webp)
 
-### 5.9 Teach Copilot
-![Teach Copilot](Screenshots/09_Teach_Copilot.png)
+### 5.5 Audit Readiness Simulator
+
+![Audit Readiness Simulator](Screenshots/07_Audit_Readiness_Simulator.webp)
+
+### 5.6 Sentiment Reviews and Rating Simulator
+
+![Sentiment Reviews and Rating Simulator](Screenshots/08_Sentiment_Reviews_Rating_Simulator.webp)
 
 ## 6. Project Files
 
