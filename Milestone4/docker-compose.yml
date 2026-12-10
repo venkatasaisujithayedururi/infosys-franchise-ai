@@ -1,0 +1,43 @@
+services:
+  franchiseops:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        INSTALL_ML: "${INSTALL_ML:-0}"
+    image: franchiseops-ai:m4-base
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      APP_KIND: "${APP_KIND:-Franchise}"
+      AI_MODE: "${AI_MODE:-off}"
+      APP_DATA_DIR: "/data"
+      HF_HOME: "/hf_cache"
+      MPLCONFIGDIR: "/data/matplotlib"
+      TZ: "Asia/Kolkata"
+      PORT: "${PORT:-8000}"
+      DEMO_MODE: "${DEMO_MODE:-0}"
+      NO_WORKER: "${NO_WORKER:-0}"
+      JWT_SECRET_KEY: "${JWT_SECRET_KEY:-}"
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD:-}"
+      HF_TOKEN: "${HF_TOKEN:-}"
+      EMAIL_ID: "${EMAIL_ID:-}"
+      EMAIL_PASSWORD: "${EMAIL_PASSWORD:-}"
+      INGEST_KEY: "${INGEST_KEY:-}"
+      KB_DRIVE_DIR: "${KB_DRIVE_DIR:-}"
+    volumes:
+      - app_data:/data
+      - hf_cache:/hf_cache
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 25s
+
+volumes:
+  app_data:
+  hf_cache:

@@ -1,0 +1,39 @@
+# Environment variables & secrets
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+
+# SQLite Database Files
+*.db
+*.sqlite
+*.sqlite3
+infosys_portal.db
+test_*.db
+Milestone1/*.db
+Milestone1/*.sqlite
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Subprocess & ngrok artifacts
+*.log
+ngrok.exe

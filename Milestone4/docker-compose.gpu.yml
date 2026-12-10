@@ -1,0 +1,18 @@
+services:
+  franchiseops:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        INSTALL_ML: "1"
+    image: franchiseops-ai:m4-gpu
+    environment:
+      AI_MODE: "${AI_MODE:-full}"
+      GPU_QUANT: "${GPU_QUANT:-nf4}"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
