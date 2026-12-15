@@ -17,7 +17,7 @@ This milestone covers:
 - AI Copilot question feeding and knowledge integration.
 - Copilot routing and RAG optimization.
 - Implementation fixes and verification.
-- Deployment documentation and evidence collection.
+- Deployment documentation and verification.
 
 > **Documentation scope:** This README covers Milestone 4 deliverables only. For the complete application architecture, agents, simulators, and role-based access control, refer to the root `README.md`.
 
@@ -170,11 +170,6 @@ Check NVIDIA GPU visibility:
 ```powershell
 docker compose exec franchiseops nvidia-smi
 ```
-The following screenshot shows the LITE deployment running on the
-NVIDIA GeForce RTX 2050, with the AI models initialized.
-
-![LITE Mode GPU and Model Status](./evidence/docker/lite_gpu_models.png)
-
 **Observed status:**
 - GPU: NVIDIA GeForce RTX 2050
 - VRAM used: 1.6 GB / 4.0 GB
@@ -264,82 +259,9 @@ Several reliability, functionality and response-handling improvements were imple
 | UTC lockout display | Added `format_lockout_ist()` | 4/4 IST lockout tests PASS |
 | Colab Cell 74 import failure | Added deterministic `_CAND_DIRS` validation and `init_db()` / `seed_all()` | `verify_cell74_fresh.py` checks 1–11 PASS |
 
-
 ---
 
-
-# 4. Screenshots and Verification Evidence
-
-Visual evidence is maintained in the `evidence/` directory.
-
-### 4.1 Evidence Index
-
-All project screenshots are organized into the following folders:
-
-| Evidence Category | Folder |
-|---|---|
-| Docker and GPU screenshots | `evidence/docker/` |
-| AI Copilot screenshots | `evidence/copilot/` |
-| Multilingual UI screenshots | `evidence/multilingual/` |
-
-**Note:** Open the `evidence/` folder in the repository to view the screenshots.
-
-### 4.2 Multilingual UI Evidence
-
-The application supports 37 languages. Selected screenshots demonstrate multilingual UI functionality.
-
-**Telugu**
-
-![Telugu UI](./evidence/multilingual/Telugu.png)
-
-**Hindi**
-
-![Hindi UI](./evidence/multilingual/Hindi.png)
-
-**Tamil**
-
-![Tamil UI](./evidence/multilingual/Tamil.png)
-
-**Marathi**
-
-![Marathi UI](./evidence/multilingual/Marathi.png)
-
-**French**
-
-![French UI](./evidence/multilingual/French.png)
-
-**English**
-
-![English UI](./evidence/multilingual/English.png)
-
-### 4.3 AI Copilot — Live Data Analysis Evidence
-
-The following screenshots demonstrate the AI Copilot's ability to analyze live franchise outlet data using read-only SQL queries and AI agent insights.
-
-**Outlet Operational Risk Analysis**
-
-The Copilot evaluates outlet performance using sales trends, inventory availability, employee performance, audit compliance and customer satisfaction. It presents operational risk classifications and identifies outlets with the highest number of open support tickets.
-
-![AI Copilot Outlet Operational Risk Analysis](./evidence/copilot/outlet_operational_risk_analysis.png)
-
-**Open Support Tickets by Outlet**
-
-The Copilot generates a visual comparison of outlets with the highest number of open tickets, including critical ticket counts.
-
-![Open Tickets by Outlet Chart](./evidence/copilot/open_tickets_by_outlet.png)
-
-**Observed capabilities:**
-- Live, read-only SQL query execution.
-- Combined insights from five AI agents.
-- Operational risk classification.
-- Identification of outlets with high open-ticket counts.
-- Automatic chart generation.
-- Follow-up questions and CSV export.
-
-
----
-
-# 5. Project Structure
+# 4. Project Structure
 
 The FranchiseOps AI Milestone 4 project is organized into modular components for application development, AI-powered operations, data management, Docker deployment and verification.
 
@@ -348,10 +270,6 @@ The FranchiseOps AI Milestone 4 project is organized into modular components for
 ```text
 Milestone4/
 ├── app/                       # Application source code
-├── evidence/                  # Project screenshots and verification evidence
-│   ├── copilot/               # AI Copilot screenshots
-│   ├── docker/                # Docker and GPU verification screenshots
-│   └── multilingual/          # Multilingual UI screenshots
 ├── FranchiseOps_Milestone4.ipynb
 ├── teach_copilot_questions.csv
 ├── taught_questions.csv
@@ -372,7 +290,6 @@ Milestone4/
 | Component | Description |
 |---|---|
 | `app/` | Core application source code and modules |
-| `evidence/` | Docker, Copilot and multilingual screenshots |
 | `FranchiseOps_Milestone4.ipynb` | Main development and implementation notebook |
 | `teach_copilot_questions.csv` | Copilot question dataset |
 | `taught_questions.csv` | Stored taught question-answer records |
@@ -418,7 +335,7 @@ Milestone4/
 
 ---
 
-# 6. Prerequisites and First-Time Setup
+# 5. Prerequisites and First-Time Setup
 
 ### Required Software
 
@@ -459,7 +376,7 @@ Configure the required secrets locally, including `JWT_SECRET_KEY` and `ADMIN_PA
 
 ---
 
-# 7. Useful Docker Commands
+# 6. Useful Docker Commands
 
 Run the commands from the Milestone 4 project directory.
 
@@ -490,7 +407,7 @@ Stopping or rebuilding the containers does not normally remove named volumes.
 
 ---
 
-# 8. Troubleshooting
+# 7. Troubleshooting
 
 | Issue | Recommended Check |
 |---|---|
@@ -516,7 +433,7 @@ The application interface may become available before all AI models finish downl
 
 ---
 
-# 9. Repository Security and Hygiene
+# 8. Repository Security and Hygiene
 
 Before committing the project to GitHub, verify that the repository does not contain:
 
@@ -543,7 +460,6 @@ git ls-files
 Ensure that safe environment templates such as `.env.example` contain placeholders only, never real credentials.
 
 ---
-
 
 ## 👥 Team Members
 
