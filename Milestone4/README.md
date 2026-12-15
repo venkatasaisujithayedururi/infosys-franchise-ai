@@ -433,69 +433,69 @@ All project screenshots are organised under the `Milestone4/evidence/` directory
 
 | Screenshot | Description |
 |---|---|
-| **05 — Home / Command Center**<br>![Home Dashboard](./Milestone4/evidence/dashboard/home.png) | Shows network-level KPIs, outlet health, alerts, and operational summaries. |
+| **05 — Home / Command Center**<br>![Home Dashboard](./evidence/dashboard/home.png) | Shows network-level KPIs, outlet health, alerts, and operational summaries. |
 | **06 — AI Copilot**<br>![AI Copilot](./evidence/dashboard/copilot.png) | Shows the AI-powered question-and-answer interface. |
 | **07 — Approvals**<br>![Approvals](./evidence/dashboard/approvals.png) | Shows pending proposals and approval workflows. |
 | **08 — Workforce**<br>![Workforce](./evidence/dashboard/workforce.png) | Shows employee, attendance, and workforce information. |
-| **09 — Outlets**<br>![Outlets](./Milestone4/evidence/dashboard/outlets.png) | Shows outlet performance and operational health. |
-| **10 — Inventory**<br>![Inventory](./Milestone4/evidence/dashboard/inventory.png) | Shows inventory levels and replenishment information. |
-| **11 — Marketing**<br>![Marketing](./Milestone4/evidence/dashboard/marketing.png) | Shows marketing performance and campaign analysis. |
-| **12 — Customer Sentiment**<br>![Customer Sentiment](./Milestone4/evidence/dashboard/sentiment.png) | Shows customer feedback and sentiment analysis. |
-| **13 — Audit**<br>![Audit](./Milestone4/evidence/dashboard/audit.png) | Shows compliance findings and audit information. |
-| **14 — Digital Twin**<br>![Digital Twin](./Milestone4/evidence/dashboard/digital_twin.png) | Shows the operational scenario and simulation interface. |
-| **15 — Reports**<br>![Reports](./Milestone4/evidence/dashboard/reports.png) | Shows available operational reports. |
-| **16 — Notifications**<br>![Notifications](./Milestone4/evidence/dashboard/notifications.png) | Shows application notifications and alerts. |
-| **17 — Live Map**<br>![Live Map](./Milestone4/evidence/dashboard/live_map.png) | Shows outlet locations and geographical operational information. |
-| **18 — Data Feed Center**<br>![Data Feed Center](./Milestone4/evidence/dashboard/data_feed.png) | Shows data ingestion options and feed information. |
-| **19 — Admin Panel**<br>![Admin Panel](./Milestone4/evidence/dashboard/admin.png) | Shows administrative and system management options. |
+| **09 — Outlets**<br>![Outlets](./evidence/dashboard/outlets.png) | Shows outlet performance and operational health. |
+| **10 — Inventory**<br>![Inventory](./evidence/dashboard/inventory.png) | Shows inventory levels and replenishment information. |
+| **11 — Marketing**<br>![Marketing](./evidence/dashboard/marketing.png) | Shows marketing performance and campaign analysis. |
+| **12 — Customer Sentiment**<br>![Customer Sentiment](./evidence/dashboard/sentiment.png) | Shows customer feedback and sentiment analysis. |
+| **13 — Audit**<br>![Audit](./evidence/dashboard/audit.png) | Shows compliance findings and audit information. |
+| **14 — Digital Twin**<br>![Digital Twin](./evidence/dashboard/digital_twin.png) | Shows the operational scenario and simulation interface. |
+| **15 — Reports**<br>![Reports](./evidence/dashboard/reports.png) | Shows available operational reports. |
+| **16 — Notifications**<br>![Notifications](./evidence/dashboard/notifications.png) | Shows application notifications and alerts. |
+| **17 — Live Map**<br>![Live Map](./evidence/dashboard/live_map.png) | Shows outlet locations and geographical operational information. |
+| **18 — Data Feed Center**<br>![Data Feed Center](./evidence/dashboard/data_feed.png) | Shows data ingestion options and feed information. |
+| **19 — Admin Panel**<br>![Admin Panel](./evidence/dashboard/admin.png) | Shows administrative and system management options. |
 
 ### 14.3 AI Agent Execution Screenshots
 
 | Screenshot | Description |
 |---|---|
-| **20 — Outlet Agent**<br>![Outlet Agent](./Milestone4/evidence/agents/outlet_agent.png) | Shows outlet performance analysis and operational health. |
-| **21 — Inventory Agent**<br>![Inventory Agent](./Milestone4/evidence/agents/inventory_agent.png) | Shows stock monitoring and inventory risk analysis. |
-| **22 — Staff Agent**<br>![Staff Agent](./Milestone4/evidence/agents/staff_agent.png) | Shows workforce and staffing analysis. |
-| **23 — Marketing Agent**<br>![Marketing Agent](./Milestone4/evidence/agents/marketing_agent.png) | Shows campaign and marketing performance analysis. |
-| **24 — Audit Agent**<br>![Audit Agent](./Milestone4/evidence/agents/audit_agent.png) | Shows compliance and inspection analysis. |
-| **25 — Feedback Agent**<br>![Feedback Agent](./Milestone4/evidence/agents/feedback_agent.png) | Shows customer feedback and sentiment analysis. |
-| **26 — Anomaly Agent**<br>![Anomaly Agent](./Milestone4/evidence/agents/anomaly_agent_dashboard.png) | Shows operational anomaly detection results. |
-| **27 — Digest Agent**<br>![Digest Agent](./Milestone4/evidence/agents/digest_agent_weekly_summary.png) | Shows consolidated operational summaries. |
+| **20 — Outlet Agent**<br>![Outlet Agent](./evidence/agents/outlet_agent.png) | Shows outlet performance analysis and operational health. |
+| **21 — Inventory Agent**<br>![Inventory Agent](./evidence/agents/inventory_agent.png) | Shows stock monitoring and inventory risk analysis. |
+| **22 — Staff Agent**<br>![Staff Agent](./evidence/agents/staff_agent.png) | Shows workforce and staffing analysis. |
+| **23 — Marketing Agent**<br>![Marketing Agent](./evidence/agents/marketing_agent.png) | Shows campaign and marketing performance analysis. |
+| **24 — Audit Agent**<br>![Audit Agent](./evidence/agents/audit_agent.png) | Shows compliance and inspection analysis. |
+| **25 — Feedback Agent**<br>![Feedback Agent](./evidence/agents/feedback_agent.png) | Shows customer feedback and sentiment analysis. |
+| **26 — Anomaly Agent**<br>![Anomaly Agent](./evidence/agents/anomaly_agent_dashboard.png) | Shows operational anomaly detection results. |
+| **27 — Digest Agent**<br>![Digest Agent](./evidence/agents/digest_agent_weekly_summary.png) | Shows consolidated operational summaries. |
 
 ### 14.4 Operational Simulator Screenshots
 
 | Screenshot | Description |
 |---|---|
-| **28 — Inventory Simulator**<br>![Inventory Simulator](./Milestone4/evidence/simulators/inventory_simulator.png) | Shows inventory scenario inputs and simulation results. |
-| **29 — Workforce Simulator**<br>![Workforce Simulator](./Milestone4/evidence/simulators/workforce_simulator.png) | Shows staffing scenarios and workforce impact. |
-| **30 — Outlet P&L Simulator**<br>![P&L Simulator](./Milestone4/evidence/simulators/outlet_pnl_simulator.png) | Shows financial scenario inputs and projected outcomes. |
-| **31 — Marketing Simulator**<br>![Marketing Simulator](./Milestone4/evidence/simulators/marketing_simulator.png) | Shows marketing budget scenarios and projected results. |
-| **32 — Sentiment Simulator**<br>![Sentiment Simulator](./Milestone4/evidence/simulators/sentiment_simulator.png) | Shows customer sentiment scenarios and projected effects. |
-| **33 — Audit Simulator**<br>![Audit Simulator](./Milestone4/evidence/simulators/audit_simulator.png) | Shows audit scenarios and compliance projections. |
+| **28 — Inventory Simulator**<br>![Inventory Simulator](./evidence/simulators/inventory_simulator.png) | Shows inventory scenario inputs and simulation results. |
+| **29 — Workforce Simulator**<br>![Workforce Simulator](./evidence/simulators/workforce_simulator.png) | Shows staffing scenarios and workforce impact. |
+| **30 — Outlet P&L Simulator**<br>![P&L Simulator](./evidence/simulators/outlet_pnl_simulator.png) | Shows financial scenario inputs and projected outcomes. |
+| **31 — Marketing Simulator**<br>![Marketing Simulator](./evidence/simulators/marketing_simulator.png) | Shows marketing budget scenarios and projected results. |
+| **32 — Sentiment Simulator**<br>![Sentiment Simulator](./evidence/simulators/sentiment_simulator.png) | Shows customer sentiment scenarios and projected effects. |
+| **33 — Audit Simulator**<br>![Audit Simulator](./evidence/simulators/audit_simulator.png) | Shows audit scenarios and compliance projections. |
 
 ### 14.5 AI Copilot and Operational Analysis
 
 | Screenshot | Description |
 |---|---|
-| **34 — Outlet Operational Risk Analysis**<br>![Outlet Operational Risk Analysis](./Milestone4/evidence/copilot/outlet_operational_risk_analysis.png) | Demonstrates outlet-level operational risk analysis. |
-| **35 — Open Tickets by Outlet**<br>![Open Tickets by Outlet](./Milestone4/evidence/copilot/open_tickets_by_outlet.png) | Demonstrates a Copilot-generated operational chart. |
+| **34 — Outlet Operational Risk Analysis**<br>![Outlet Operational Risk Analysis](./evidence/copilot/outlet_operational_risk_analysis.png) | Demonstrates outlet-level operational risk analysis. |
+| **35 — Open Tickets by Outlet**<br>![Open Tickets by Outlet](./evidence/copilot/open_tickets_by_outlet.png) | Demonstrates a Copilot-generated operational chart. |
 
 ### 14.6 Docker and GPU Verification
 
 | Screenshot | Description |
 |---|---|
-| **36 — LITE GPU Models**<br>![LITE GPU Models](./Milestone4/evidence/docker/lite_gpu_models.png) | Shows model and GPU information for the LITE deployment. |
+| **36 — LITE GPU Models**<br>![LITE GPU Models](./evidence/docker/lite_gpu_models.png) | Shows model and GPU information for the LITE deployment. |
 
 ### 14.7 Multilingual Application Interface
 
 | Screenshot | Description |
 |---|---|
-| **37 — English**<br>![English Interface](./Milestone4/evidence/multilingual/English.png) | Shows the application interface in English. |
-| **38 — French**<br>![French Interface](./Milestone4/evidence/multilingual/French.png) | Shows the application interface in French. |
-| **39 — Hindi**<br>![Hindi Interface](./Milestone4/evidence/multilingual/Hindi.png) | Shows the application interface in Hindi. |
-| **40 — Marathi**<br>![Marathi Interface](./Milestone4/evidence/multilingual/Marathi.png) | Shows the application interface in Marathi. |
-| **41 — Tamil**<br>![Tamil Interface](./Milestone4/evidence/multilingual/Tamil.png) | Shows the application interface in Tamil. |
-| **42 — Telugu**<br>![Telugu Interface](./Milestone4/evidence/multilingual/Telugu.png) | Shows the application interface in Telugu. |
+| **37 — English**<br>![English Interface](./evidence/multilingual/English.png) | Shows the application interface in English. |
+| **38 — French**<br>![French Interface](./evidence/multilingual/French.png) | Shows the application interface in French. |
+| **39 — Hindi**<br>![Hindi Interface](./evidence/multilingual/Hindi.png) | Shows the application interface in Hindi. |
+| **40 — Marathi**<br>![Marathi Interface](./evidence/multilingual/Marathi.png) | Shows the application interface in Marathi. |
+| **41 — Tamil**<br>![Tamil Interface](./evidence/multilingual/Tamil.png) | Shows the application interface in Tamil. |
+| **42 — Telugu**<br>![Telugu Interface](./evidence/multilingual/Telugu.png) | Shows the application interface in Telugu. |
 
 
 ---
