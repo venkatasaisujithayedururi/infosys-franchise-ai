@@ -471,7 +471,7 @@ All project screenshots are organised under the `Milestone4/evidence/` directory
 | **30 — Outlet P&L Simulator**<br>![P&L Simulator](./evidence/simulators/outlet_pnl_simulator.png) | Shows financial scenario inputs and projected outcomes. |
 | **31 — Marketing Simulator**<br>![Marketing Simulator](./evidence/simulators/marketing_simulator.png) | Shows marketing budget scenarios and projected results. |
 | **32 — Sentiment Simulator**<br>![Sentiment Simulator](./evidence/simulators/sentiment_simulator.png) | Shows customer sentiment scenarios and projected effects. |
-| **33 — Audit Simulator**<br>![Audit Simulator](./evidence/simulators/audit_simulator.png) | Shows audit scenarios and compliance projections. |
+| **33 — Audit Simulator**<br>![Audit Simulator](./evidence/simulators/audit_simulator.png) | Shows audit scenarios and compliance projections. | 
 
 ### 14.5 AI Copilot and Operational Analysis
 
