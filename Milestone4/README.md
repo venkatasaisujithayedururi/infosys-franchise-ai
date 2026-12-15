@@ -460,7 +460,7 @@ All project screenshots are organised under the `Milestone4/evidence/` directory
 | **24 — Audit Agent**<br>![Audit Agent](./evidence/agents/audit_agent.png) | Shows compliance and inspection analysis. |
 | **25 — Feedback Agent**<br>![Feedback Agent](./evidence/agents/feedback_agent.png) | Shows customer feedback and sentiment analysis. |
 | **26 — Anomaly Agent**<br>![Anomaly Agent](./evidence/agents/anomaly_agent_dashboard.png) | Shows operational anomaly detection results. |
-| **27 — Digest Agent**<br>![Digest Agent](./evidence/agents/digest_agent_weekly_summary.png) | Shows consolidated operational summaries. |
+
 
 ### 14.4 Operational Simulator Screenshots
 
