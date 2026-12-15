@@ -424,19 +424,19 @@ All project screenshots are organised under the `Milestone4/evidence/` directory
 
 | Screenshot | Description |
 |---|---|
-| **01 — Login**<br>![Login](./Milestone4/evidence/authentication/login.png) | Shows the application sign-in page and authenticated access. |
-| **02 — Registration**<br>![Registration](./Milestone4/evidence/authentication/registration.png) | Shows the user registration interface. |
-| **03 — User Profile**<br>![User Profile](./Milestone4/evidence/authentication/profile.png) | Shows the signed-in user's profile and account information. |
-| **04 — Access Denied (HTTP 403)**<br>![Access Denied](./Milestone4/evidence/authentication/access_denied_403.png) | Demonstrates role-based access restrictions. |
+| **01 — Login**<br>![Login](./evidence/authentication/login.png) | Shows the application sign-in page and authenticated access. |
+| **02 — Registration**<br>![Registration](./evidence/authentication/registration.png) | Shows the user registration interface. |
+| **03 — User Profile**<br>![User Profile](./evidence/authentication/profile.png) | Shows the signed-in user's profile and account information. |
+| **04 — Access Denied (HTTP 403)**<br>![Access Denied](./evidence/authentication/access_denied_403.png) | Demonstrates role-based access restrictions. |
 
 ### 14.2 Home Dashboard and Main Application Modules
 
 | Screenshot | Description |
 |---|---|
 | **05 — Home / Command Center**<br>![Home Dashboard](./Milestone4/evidence/dashboard/home.png) | Shows network-level KPIs, outlet health, alerts, and operational summaries. |
-| **06 — AI Copilot**<br>![AI Copilot](./Milestone4/evidence/dashboard/copilot.png) | Shows the AI-powered question-and-answer interface. |
-| **07 — Approvals**<br>![Approvals](./Milestone4/evidence/dashboard/approvals.png) | Shows pending proposals and approval workflows. |
-| **08 — Workforce**<br>![Workforce](./Milestone4/evidence/dashboard/workforce.png) | Shows employee, attendance, and workforce information. |
+| **06 — AI Copilot**<br>![AI Copilot](./evidence/dashboard/copilot.png) | Shows the AI-powered question-and-answer interface. |
+| **07 — Approvals**<br>![Approvals](./evidence/dashboard/approvals.png) | Shows pending proposals and approval workflows. |
+| **08 — Workforce**<br>![Workforce](./evidence/dashboard/workforce.png) | Shows employee, attendance, and workforce information. |
 | **09 — Outlets**<br>![Outlets](./Milestone4/evidence/dashboard/outlets.png) | Shows outlet performance and operational health. |
 | **10 — Inventory**<br>![Inventory](./Milestone4/evidence/dashboard/inventory.png) | Shows inventory levels and replenishment information. |
 | **11 — Marketing**<br>![Marketing](./Milestone4/evidence/dashboard/marketing.png) | Shows marketing performance and campaign analysis. |
